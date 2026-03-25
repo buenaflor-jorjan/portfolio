@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jorjan Mae Buenaflor | Portfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      background: white;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero {
+      padding: 72px 0 56px;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .16em;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    h1 {
+      font-size: 44px;
+      line-height: 1.1;
+      margin: 10px 0 16px;
+    }
+    .lead {
+      font-size: 18px;
+      max-width: 760px;
+      color: var(--muted);
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .tag {
+      background: #eff6ff;
+      color: #1e3a8a;
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    main {
+      padding: 44px 0 72px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 28px;
+      margin-bottom: 18px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.35fr .95fr;
+      gap: 24px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 19px;
+    }
+    .muted { color: var(--muted); }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skill {
+      background: #f1f5f9;
+      padding: 9px 12px;
+      border-radius: 999px;
+      font-size: 14px;
+    }
+    .contact {
+      background: #0f172a;
+      color: white;
+      border-radius: 24px;
+      padding: 30px;
+    }
+    .contact .muted { color: #cbd5e1; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .contact a { color: #93c5fd; }
+    @media (max-width: 800px) {
+      .grid { grid-template-columns: 1fr; }
+      h1 { font-size: 34px; }
+      .hero { padding: 56px 0 44px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <div class="eyebrow">Portfolio</div>
+      <h1>Jorjan Mae Buenaflor</h1>
+      <p class="lead">
+        Information Technology student focused on systems, infrastructure, data analysis, and project coordination. I enjoy improving workflows, working with real-time systems, and building practical solutions that connect technology with real-world operations.
+      </p>
+      <div class="tags">
+        <span class="tag">Mississauga, ON</span>
+        <span class="tag">IT • Systems • Data</span>
+        <span class="tag">Open to Internships</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <div class="card">
+        <h2>About Me</h2>
+        <p class="muted">
+          I’m currently studying Information Technology at York University after beginning my academic path in Software Engineering. That background gave me a strong foundation in programming and analytical thinking, while IT helped me focus more deeply on systems, infrastructure, operations, and data-driven problem solving.
+        </p>
+        <p class="muted">
+          Through Air Canada, hackathons, and my own e-commerce platform, I’ve built experience working with real-time workflows, structured data, UX/UI, and process improvement.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Top Skills</h2>
+        <div class="skills">
+          <span class="skill">SQL</span>
+          <span class="skill">Excel</span>
+          <span class="skill">Linux/Unix</span>
+          <span class="skill">Git</span>
+          <span class="skill">Java</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">C/C++</span>
+          <span class="skill">Systems & Infrastructure</span>
+          <span class="skill">Data Analysis</span>
+          <span class="skill">Project Coordination</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Fuse Toronto E-Commerce Optimization</h3>
+          <p class="muted">Built and managed a Shopify-based e-commerce platform, improved site performance by reducing heavy assets, and used sales and engagement data to refine workflows and user experience.</p>
+          <p><strong>Tools:</strong> Shopify, Excel, Adobe Photoshop</p>
+        </div>
+        <div class="card">
+          <h3>Healthcare Accessibility Hackathon</h3>
+          <p class="muted">Collaborated on a software concept to improve healthcare accessibility for seniors, contributing to system architecture, usability planning, and team delivery under tight deadlines.</p>
+          <p><strong>Tools:</strong> Systems Design, UX/UI, Team Collaboration</p>
+        </div>
+        <div class="card">
+          <h3>Arduino Plant Watering System</h3>
+          <p class="muted">Built a simple automated watering system using Arduino and sensor-based logic to monitor conditions and trigger watering.</p>
+          <p><strong>Tools:</strong> Arduino, Embedded Logic, Troubleshooting</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Customer Service Specialist — Air Canada</h3>
+          <p class="muted">Utilized real-time airline systems in a high-volume operational environment; ensured data accuracy across ticketing, baggage, and verification workflows; resolved system and process issues through cross-functional collaboration.</p>
+        </div>
+        <div class="card">
+          <h3>Co-Founder & E-Commerce Systems Developer — Fuse Toronto</h3>
+          <p class="muted">Built and managed a Shopify-based e-commerce platform, optimized workflows across inventory, orders, and transactions, and used data-driven analysis to improve platform performance and customer experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>Let’s Connect</h2>
+      <p class="muted">I’m currently looking for internship opportunities in Information Technology, systems, data analysis, and project coordination.</p>
+      <p><strong>Email:</strong> <a href="mailto:jorjanmae@icloud.com">jorjanmae@icloud.com</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/jorjan-buenaflor" target="_blank">linkedin.com/in/jorjan-buenaflor</a></p>
+    </section>
+  </main>
+</body>
+</html>
